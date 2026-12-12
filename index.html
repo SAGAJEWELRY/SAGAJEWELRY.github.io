@@ -127,6 +127,7 @@ h1,h2,h3,p{margin:0}
   font-size:clamp(1.75rem,4vw,3rem);
   font-weight:400;line-height:1.1;letter-spacing:-.01em;
   overflow-wrap:break-word;
+  margin-bottom:var(--space-4);
 }
 .section-copy{color:var(--text-muted);max-width:560px}
 .section-head{margin-bottom:var(--space-8)}
@@ -165,6 +166,69 @@ h1,h2,h3,p{margin:0}
 .btn--outline{border-color:var(--text-ink);color:var(--text-ink);background:transparent}
 .btn--outline:hover{background:var(--text-ink);color:var(--text-on-dark)}
 
+/* ===== @SAGA.VE y @SAGAFORMEN: texto plano color rosa oscuro unificado ===== */
+.link-saga-pink{
+  display:inline-block;
+  color:#B52B65;
+  font-family:var(--sans);
+  font-size:.8125rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;
+  text-decoration:none;
+  background:transparent;border:none;padding:0;
+  transition:opacity .25s ease;
+}
+.link-saga-pink:hover{opacity:.7}
+
+/* ===== Contenedor sección social (rosa) ===== */
+.saga-social-section{
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;
+  padding:18px 16px;
+  gap:8px;
+  width:100%;box-sizing:border-box;
+  height:auto;min-height:unset;
+}
+
+.saga-social-section p,
+.saga-social-section a,
+.saga-men-row {
+  margin:0;
+}
+
+/* ===== Fila inferior: label + @SAGAFORMEN ===== */
+.saga-men-row{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
+  gap:8px;
+}
+.saga-men-label{display:inline-flex;align-items:center;gap:8px}
+
+/* ===== Botón WHATSAPP (tono vino/fucsia #B52B65, fuente serif) ===== */
+.btn-whatsapp{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background-color:transparent;color:#B52B65;
+  border:1px solid #B52B65;border-radius:9999px;
+  padding:10px 24px;
+  font-family:var(--serif);
+  font-size:.8125rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  text-decoration:none;line-height:1;
+  transition:background-color .25s ease;
+}
+.btn-whatsapp:hover{background-color:rgba(181,43,101,.06)}
+.btn-whatsapp svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* ===== Botón NUESTRA ESENCIA (gris #333, fuente sans-serif) ===== */
+.btn-nuestra-esencia{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background-color:transparent;color:#333;
+  border:1px solid #333;border-radius:9999px;
+  padding:10px 24px;
+  font-family:var(--sans);
+  font-size:.8125rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  text-decoration:none;line-height:1;
+  transition:background-color .25s ease;
+}
+.btn-nuestra-esencia:hover{background-color:rgba(51,51,51,.06)}
+.btn-nuestra-esencia svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
 .btn--block{width:100%}
 
 /* ============================================================
@@ -195,6 +259,23 @@ h1,h2,h3,p{margin:0}
   display:inline-flex;align-items:center;min-height:44px;
   font-family:var(--serif);font-size:1.625rem;letter-spacing:.14em;line-height:1;
   color:var(--text-ink);white-space:nowrap;padding:6px 0;
+}
+
+/* Logo SVG vectorial */
+.saga-logo-header{
+  height:36px;
+  width:auto;
+  display:block;
+}
+.saga-logo-footer{
+  height:34px;
+  width:auto;
+  display:block;
+  padding-left:0;
+}
+@media (max-width: 480px){
+  .saga-logo-header{height:32px}
+  .saga-logo-footer{height:30px}
 }
 .nav-actions{display:flex;align-items:center;gap:var(--space-3)}
 
@@ -445,6 +526,7 @@ h1,h2,h3,p{margin:0}
 .story-figure img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
 .story-content .eyebrow{margin-bottom:var(--space-4)}
 .story-content .section-copy{margin-bottom:var(--space-5)}
+.story-content .section-copy + .section-copy{margin-top:1.25rem}
 @media (min-width:900px){
   .story-grid{grid-template-columns:.9fr 1.1fr;align-items:center}
   .story-images{gap:18px}
@@ -462,7 +544,8 @@ h1,h2,h3,p{margin:0}
   display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-5);
   margin-bottom:var(--space-8);
 }
-.collection-header .section-title{margin-top:var(--space-3)}
+.collection-header .eyebrow{font-family:var(--sans);font-size:.75rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-fuchsia-deep)}
+.collection-header .section-title{font-family:var(--serif);font-size:clamp(1.75rem,4vw,3rem);font-weight:400;line-height:1.1;letter-spacing:-.01em;margin-top:var(--space-3)}
 .product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .product-card{
   background:var(--bg-surface);border-radius:4px;overflow:hidden;
@@ -485,11 +568,11 @@ h1,h2,h3,p{margin:0}
   padding:6px 10px;border-radius:999px;line-height:1;
 }
 .product-info{padding:14px 12px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
-.product-info h3{font-family:var(--serif);font-size:1.0625rem;font-weight:400;line-height:1.3;overflow-wrap:break-word}
+.product-info h3{font-family:var(--serif);font-size:.875rem;font-weight:400;line-height:1.35;letter-spacing:.08em;overflow-wrap:break-word;text-transform:uppercase}
 .product-price{overflow-wrap:break-word}
 .product-info p{
-  font-family:var(--sans);
-  color:var(--text-muted);font-size:.875rem;line-height:1.5;
+  font-family:var(--serif);
+  color:var(--text-muted);font-size:.875rem;line-height:1.5;font-weight:300;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
 }
 .product-price{
@@ -500,9 +583,12 @@ h1,h2,h3,p{margin:0}
   .product-grid{gap:24px}
   .product-info{padding:16px}
 }
+@media (max-width:768px){
+  .product-info h3{font-size:.75rem;letter-spacing:.06em;line-height:1.3}
+}
 @media (min-width:1024px){
   .product-grid{grid-template-columns:repeat(4,1fr)}
-  .product-info h3{font-size:1.125rem}
+  .product-info h3{font-size:.875rem}
 }
 @media (min-width:768px){
   .collection-header{flex-direction:row;align-items:flex-end;justify-content:space-between}
@@ -556,22 +642,6 @@ h1,h2,h3,p{margin:0}
   letter-spacing:.1em;text-transform:uppercase;min-height:44px;line-height:44px;
 }
 .ig-handle:hover{text-decoration:underline}
-.ig-men{
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
-  gap:12px;margin-top:var(--space-3);
-  color:var(--text-ink);font-size:.875rem;
-}
-.ig-men-label{display:inline-flex;align-items:center;gap:8px;min-height:44px}
-.ig-men-pill{
-  display:inline-flex;align-items:center;justify-content:center;
-  min-height:44px;padding:0 24px;
-  background:var(--bg-ink);color:var(--text-on-dark);
-  border-radius:999px;
-  font-family:var(--sans);
-  font-size:.8125rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
-  transition:background var(--t-base),transform var(--t-base),box-shadow var(--t-base);
-}
-.ig-men-pill:hover{background:#000;transform:translateY(-2px);box-shadow:var(--shadow-md)}
 @media (min-width:480px){
   .instagram-grid{grid-template-columns:repeat(3,1fr);gap:10px}
 }
@@ -584,13 +654,16 @@ h1,h2,h3,p{margin:0}
    ============================================================ */
 .map-link{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  min-height:44px;padding:0 20px;
-  background:var(--bg-ink);color:var(--text-on-dark);
-  border-radius:9999px;
-  font-size:.625rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
-  transition:background var(--t-base),transform var(--t-base),box-shadow var(--t-base);
+  min-height:44px;padding:10px 24px;
+  background-color:transparent;color:#333;
+  border:1px solid #333;border-radius:9999px;
+  font-family:var(--serif);
+  font-size:.8125rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  text-decoration:none;line-height:1;
+  transition:background-color .25s ease;
 }
-.map-link:hover{background:#000;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.map-link:hover{background-color:rgba(51,51,51,.06);text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.map-link svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 
 /* ============================================================
    ATENCIÓN PERSONALIZADA (cierre de página)
@@ -629,7 +702,23 @@ h1,h2,h3,p{margin:0}
    ============================================================ */
 .footer{background:var(--bg-surface);border-top:1px solid var(--border-subtle);padding:clamp(28px,5vw,64px) 0 20px}
 .footer-grid{display:grid;gap:var(--space-5)}
-.footer-brand .logo{display:inline-block;font-size:1.75rem;margin-bottom:var(--space-3)}
+.footer-brand{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  text-align:left;
+}
+.footer-brand .logo{
+  display:block;
+  margin-bottom:var(--space-3);
+  margin-left:-2px;
+  padding-left:0;
+}
+.footer-brand .logo img{
+  display:block;
+  margin-left:0;
+  padding-left:0;
+}
 .footer-brand p{color:var(--text-muted);font-size:.9375rem;max-width:300px}
 .footer-brand .ig-inline{
   display:inline-block;margin-top:var(--space-2);min-height:38px;line-height:38px;
@@ -698,7 +787,7 @@ h1,h2,h3,p{margin:0}
 }
 .wa-row:hover{background:var(--bg-cream)}
 .wa-row svg{flex:none;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;color:var(--text-ink)}
-.wa-row strong{display:block;font-size:.9375rem;font-weight:500;color:var(--text-ink);line-height:1.3}
+.wa-row strong{display:block;font-family:var(--serif);font-size:.9375rem;font-weight:500;color:var(--text-ink);line-height:1.3}
 .wa-row span{display:block;font-family:var(--sans);font-variant-numeric:tabular-nums;font-size:.875rem;color:var(--text-muted);line-height:1.4}
 
 /* ============================================================
@@ -783,8 +872,11 @@ html.js .instagram-grid .ig-item:nth-child(6){transition-delay:.3s}
   line-height:1.15;margin-bottom:var(--space-4);
 }
 .modal--maps h2{
-  text-transform:uppercase;letter-spacing:.05em;
-  font-size:clamp(2rem,6vw,2.625rem);
+  font-size:clamp(1.375rem,3vw,1.75rem); /* 22px–28px */
+  line-height:1.2;letter-spacing:.08em;
+  margin:0 0 18px 0;
+  text-align:center;
+  text-indent:.08em; /* compensa el letter-spacing derecho para centrado óptico perfecto */
 }
 .modal p{color:var(--text-muted);font-size:.9375rem;margin-bottom:var(--space-6)}
 .modal p strong{color:var(--accent-fuchsia-deep);font-weight:500}
@@ -798,17 +890,22 @@ html.js .instagram-grid .ig-item:nth-child(6){transition-delay:.3s}
 .modal-close:hover{background:var(--bg-cream)}
 
 /* Variante: ventana con las tiendas (sin mapas incrustados) */
-.modal--maps{width:min(420px,100%);text-align:center;padding-top:clamp(28px,5vw,40px)}
-.modal--maps .modal-head{text-align:center;margin-bottom:var(--space-4)}
+.modal--maps{width:min(420px,100%);text-align:center;padding:32px 28px;height:auto;max-height:fit-content}
+.modal--maps .modal-head{text-align:center;margin-bottom:0}
+.modal-eyebrow{
+  display:block;color:#B52B65;
+  font-size:.6875rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+  margin-bottom:8px;
+}
 .maps-stack{display:grid}
 .map-embed{
   display:flex;flex-direction:column;align-items:center;gap:var(--space-2);
-  padding:var(--space-5) 0;border-top:1px solid var(--border-subtle);
+  padding:14px 0;border-top:1px solid var(--border-subtle);
 }
 .map-embed:first-child{border-top:0}
-.map-embed h3{font-family:var(--serif);font-size:1.125rem;font-weight:400}
+.map-embed h3{font-family:var(--serif);font-size:1.125rem;font-weight:400;margin-bottom:6px}
 .map-pin{
-  display:inline-flex;color:var(--text-ink);
+  display:inline-flex;color:#B52B65;
   margin-bottom:var(--space-1);
 }
 .map-pin svg{
@@ -853,7 +950,9 @@ html.js .reveal.is-visible{opacity:1;transform:none}
 <!-- ================= NAVEGACIÓN ================= -->
 <header class="navbar">
   <div class="container nav-inner">
-    <a class="logo" href="#inicio" aria-label="SAGA, ir al inicio">SAGA</a>
+    <a class="logo" href="#inicio" aria-label="SAGA, ir al inicio">
+      <img src="assets/logo-saga.svg" alt="SAGA" class="saga-logo-header" />
+    </a>
 
     <nav aria-label="Navegación principal">
       <ul class="nav-links" id="navLinks">
@@ -941,7 +1040,7 @@ html.js .reveal.is-visible{opacity:1;transform:none}
         loop
         muted
         playsinline
-        preload="metadata"
+        preload="auto"
         poster="./assets/hero-poster.webp"
       >
         <source src="./assets/hero-bg.mp4" type="video/mp4" />
@@ -963,7 +1062,7 @@ html.js .reveal.is-visible{opacity:1;transform:none}
             Explorar colección
             <span class="arrow arrow--diag" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.5 7H17v8.5"/></svg></span>
           </a>
-          <a class="btn btn--outline" href="#esencia">Nuestra esencia</a>
+          <a class="btn btn-nuestra-esencia" href="#esencia">Nuestra esencia</a>
         </div>
       </div>
 
@@ -1021,11 +1120,12 @@ html.js .reveal.is-visible{opacity:1;transform:none}
 
       <div class="story-content reveal">
         <span class="eyebrow">La esencia SAGA</span>
+        <h2 class="section-title">Lo especial está en los detalles</h2>
         <p class="section-copy">
-          Cada pieza es elaborada cuidadosamente, prestando atención a los
-          materiales, los acabados y elementos que la hace especial. Buscamos
-          combinar belleza con significado, comodidad y calidad para que
-          disfrutes de joyas que puedas hacer verdaderamente tuyas.
+          Cada pieza es elaborada cuidadosamente, prestando atención al material
+          a utilizar, los acabados y elementos que la hacen especial. Siempre
+          buscamos combinar belleza con significado, comodidad y calidad, para
+          que luzcas una joya que puedas hacerla verdaderamente tuya.
         </p>
         <p class="section-copy">
           En SAGA creemos que las joyas son mucho más que accesorios: son
@@ -1050,12 +1150,12 @@ html.js .reveal.is-visible{opacity:1;transform:none}
       <div class="product-grid">
         <article class="product-card reveal">
           <div class="product-media">
-            <span class="product-tag">Favorito</span>
+            <span class="product-tag">FAVORITO</span>
             <img src="assets/product-crystal-bracelets.webp" alt="Primer plano de pulseras de cuentas facetadas cristal y oro sobre blusa blanca" width="1200" height="1800" loading="lazy" decoding="async" />
           </div>
           <div class="product-info">
-            <h3>Pulseras Cristal y Oro</h3>
-            <p>Cristal y oro que capturan la luz.</p>
+            <h3>PULSERAS CRISTAL Y BALINES</h3>
+            <p>Cuentas cristalinas y doradas que capturan la luz.</p>
             <span class="product-price">Consultar precio</span>
           </div>
         </article>
@@ -1065,19 +1165,19 @@ html.js .reveal.is-visible{opacity:1;transform:none}
             <img src="assets/product-baguette-earrings.webp" alt="Arracadas con circonias baguette de colores sobre barra rosa pastel" width="720" height="1080" loading="lazy" decoding="async" />
           </div>
           <div class="product-info">
-            <h3>Arracadas Baguette</h3>
-            <p>Acentos de color en esmeralda, fucsia y blanco.</p>
+            <h3>ARGOLLAS BAGUETTE</h3>
+            <p>Acentos de color en tono esmeralda, fucsia y blanco.</p>
             <span class="product-price">Consultar precio</span>
           </div>
         </article>
 
         <article class="product-card reveal">
           <div class="product-media">
-            <span class="product-tag">Nuevo</span>
+            <span class="product-tag">NUEVO</span>
             <img src="assets/product-pave-heart.webp" alt="Set de corazón pavé dorado sobre base hexagonal rosa pastel" width="1200" height="1800" loading="lazy" decoding="async" />
           </div>
           <div class="product-info">
-            <h3>Set Corazón Pavé</h3>
+            <h3>SET CORAZÓN PAVÉ</h3>
             <p>Circonias doradas para acompañar cada momento.</p>
             <span class="product-price">Consultar precio</span>
           </div>
@@ -1085,11 +1185,11 @@ html.js .reveal.is-visible{opacity:1;transform:none}
 
         <article class="product-card reveal">
           <div class="product-media">
-            <span class="product-tag">Temporada</span>
+            <span class="product-tag">TEMPORADA</span>
             <img src="assets/product-bicolor-heart.webp" alt="Set de corazón bicolor rosa y fucsia sobre madera y acrílico pastel" width="720" height="1080" loading="lazy" decoding="async" />
           </div>
           <div class="product-info">
-            <h3>Set Corazón Bicolor</h3>
+            <h3>SET CORAZÓN BICOLOR</h3>
             <p>Collar y topitos en rosa y fucsia.</p>
             <span class="product-price">Consultar precio</span>
           </div>
@@ -1103,7 +1203,7 @@ html.js .reveal.is-visible{opacity:1;transform:none}
     <div class="container editorial-grid">
       <div class="editorial-content reveal">
         <span class="eyebrow">Tu estilo, tu forma</span>
-        <h2 class="section-title">Diseñadas para combinar. Creadas para permanecer</h2>
+        <h2 class="section-title">Diseñadas para combinar<br />Creadas para permanecer</h2>
         <p class="section-copy">
           Combina varias piezas o lleva una sola, creemos que la joyería no
           tiene reglas, solo infinitas posibilidades.
@@ -1155,14 +1255,18 @@ html.js .reveal.is-visible{opacity:1;transform:none}
           <span class="ig-badge" aria-hidden="true">Cotidiano</span>
         </a>
         <a class="ig-item reveal" href="https://www.instagram.com/saga.ve/" target="_blank" rel="noopener" aria-label="Publicación 6 (Pareja) de Instagram @saga.ve (se abre en una pestaña nueva)">
-          <img src="assets/feed-collar.webp" alt="Collar dorado de doble capa con eslabones ovalados pavé sobre blusa blanca" width="800" height="1237" loading="lazy" decoding="async" />
+          <img src="assets/feed-pareja-new.webp" alt="Pulseras con iniciales C y B entrelazadas sobre fondo neutro" width="800" height="971" loading="lazy" decoding="async" style="object-position: center 55%;" />
           <span class="ig-badge" aria-hidden="true">PAREJA</span>
         </a>
       </div>
 
-      <div class="ig-men">
-        <span class="ig-men-label">Colección masculina <span class="arrow arrow--right" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span>
-        <a class="ig-men-pill" href="https://instagram.com/sagaformen" target="_blank" rel="noopener">@SAGAFORMEN</a>
+      <div class="saga-social-section">
+        <a class="link-saga-pink" href="https://www.instagram.com/saga.ve/" target="_blank" rel="noopener">@SAGA.VE</a>
+        <div class="saga-men-row">
+          <span class="saga-men-label">Colección masculina <span class="arrow arrow--right" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></span>
+          <a class="link-saga-pink" href="https://instagram.com/sagaformen" target="_blank" rel="noopener">@SAGAFORMEN</a>
+        </div>
+      </div>
       </div>
     </div>
   </section>
@@ -1172,9 +1276,9 @@ html.js .reveal.is-visible{opacity:1;transform:none}
     <div class="container reveal">
       <h2>Atención personalizada</h2>
       <div class="contact-wa-wrap">
-        <button class="btn btn--dark contact-wa" id="contactWaBtn" type="button" aria-haspopup="dialog" aria-controls="contactWaPanel" aria-expanded="false">
+        <button class="btn btn-whatsapp contact-wa" id="contactWaBtn" type="button" aria-haspopup="dialog" aria-controls="contactWaPanel" aria-expanded="false">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2S2 6.477 2 12c0 1.379.28 2.693.784 3.888c.279.66.418.99.436 1.24c.017.25-.057.524-.204 1.073L2 22l3.799-1.016c.549-.147.823-.22 1.073-.204c.25.018.58.157 1.24.436A10 10 0 0 0 12 22Z"/><path d="m8.588 12.377l.871-1.081c.367-.456.82-.88.857-1.488c.008-.153-.1-.841-.315-2.218C9.916 7.049 9.41 7 8.973 7c-.57 0-.855 0-1.138.13c-.358.163-.725.622-.806 1.007c-.064.305-.016.515.079.935c.402 1.783 1.347 3.544 2.811 5.009c1.465 1.464 3.226 2.409 5.01 2.811c.42.095.629.143.934.079c.385-.08.844-.448 1.008-.806c.129-.283.129-.568.129-1.138c0-.438-.049-.943-.59-1.028c-1.377-.216-2.065-.323-2.218-.315c-.607.036-1.032.49-1.488.857l-1.081.87"/></svg>
-          WhatsApp
+          WHATSAPP
         </button>
         <div class="nav-wa-panel contact-wa-panel" id="contactWaPanel" role="dialog" aria-label="Números de WhatsApp de SAGA" hidden>
           <div class="fab-panel-head">
@@ -1207,7 +1311,9 @@ html.js .reveal.is-visible{opacity:1;transform:none}
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="logo" href="#inicio" aria-label="SAGA, ir al inicio">SAGA</a>
+        <a class="logo" href="#inicio" aria-label="SAGA, ir al inicio">
+          <img src="assets/logo-saga.svg" alt="SAGA" class="saga-logo-footer" />
+        </a>
         <p>Joyas hechas con amor<br />Regalos con sentido</p>
         <a class="ig-inline" href="https://www.instagram.com/saga.ve/" target="_blank" rel="noopener">@saga.ve</a>
       </div>
